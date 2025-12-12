@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build outputs
+dist/
+build/
+client/dist/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Electron (not used but keeping for safety)
+electron/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+.mysql_temp_pass.txt
+
+# IDE
+.vscode/
+.idea/
+
+# Uploads
+attached_assets/
+
+# Generated files
+vite.config.ts.*
+*.tar.gz
+server/public
